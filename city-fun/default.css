@@ -1,12 +1,10 @@
 /* =====================================================
-   1. GENERAL PAGE STYLES (Change to Google Fonts and use Roboto and Inter
+   1. GENERAL PAGE STYLES 
    ===================================================== */
 
 body {
     font-family: 'Public Sans',
         sans-serif;
-
-    font-style: normal;
 
     font-weight: 200;
     /* Make the text very bold. */
@@ -27,13 +25,8 @@ body {
 
 .menu1 {
     display: flex;
-    /* Arrange menu items in a row. */
-
     justify-content: space-around;
-    /* Distribute space around the menu items. */
-
     align-items: left;
-    /* Vertically center the menu items. */
 }
 
 .menu1 a {
@@ -52,24 +45,14 @@ body {
 
 #wrapper {
     width: 90%;
-    /* Make the content container 90% of the page width. */
-
     margin: 0 auto;
-    /* Center the container horizontally. */
 }
 
 h1 {
     text-align: center;
-    /* Align the main heading to the left. */
-
     font-size: 4em;
-    /* Make the heading four times the base font size. */
-
     color: #fefefe;
-
     margin-bottom: 3.5em;
-    /* Add space below the heading. */
-
 }
 
 header h2 {
@@ -201,7 +184,7 @@ section {
     /* Align the text along both edges where possible. */
 }
 
-/* Select the last paragraph inside an article. */
+
 article p:last-child {
     margin-bottom: 80px;
     /* Add extra space below the final paragraph. */
@@ -288,7 +271,6 @@ footer a {
     width: 80%;
     /* Prevents text from touching edge of image */
 
-    /* Optional: Adds a dark tint box to ensure readability */
     background-color: rgba(0, 0, 0, 0.5);
     padding: 20px;
     border-radius: 8px;
@@ -423,7 +405,7 @@ footer a {
    8. POLITICS PAGE LAYOUT
    ===================================================== */
 
-.history_h2 {
+.politics_h2 {
 
 
     text-align: left;
@@ -488,11 +470,6 @@ footer a {
 
     line-height: 1.5em;
     /* Add vertical space between lines for readability. */
-}
-
-.history_text p {
-    margin-top: 0;
-    /* Remove the top margin from story paragraphs. */
 }
 
 /* =====================================================
@@ -1189,92 +1166,20 @@ footer a {
         /* Keep link backgrounds transparent. */
     }
 
-    /* Hide the menu until it is opened. */
     .menu1 {
-        display: none;
-        /* The menu stays hidden until another class displays it. */
-
-        position: fixed;
-        /* Fix the menu to the viewport. */
-
-        top: 0;
-        /* Align it with the top edge. */
-
-        left: 0;
-        /* Align it with the left edge. */
-
-        width: 100%;
-        /* Fill the viewport width. */
-
-        height: 100%;
-        /* Fill the available viewport height. */
-
-        background: white;
-        /* Use a white background. */
-
-        flex-direction: column;
-        /* Stack menu links vertically. */
-
-        justify-content: center;
-        /* Center links vertically. */
-
-        align-items: center;
-        /* Center links horizontally. */
-
-        z-index: 1000;
-        /* Place the menu above most page content. */
-    }
-
-    /* Make each mobile menu link easier to tap. */
-    .menu1 a {
-        padding: 20px;
-        /* Add space inside each link. */
-    }
-
-
-    /* Apply this class when the mobile menu is opened. */
-    .menu-deployed {
         display: flex;
-        /* Make the expanded menu visible using Flexbox. */
-
-        flex-direction: column;
-        /* Stack the links vertically. */
-
-        justify-content: center;
-        /* Center the links vertically. */
-
-        align-items: center;
-        /* Center the links horizontally. */
-
+        flex-direction: row;
+        position: static;
         width: 100%;
-        /* Fill the screen width. */
+        height: auto;
+        background: transparent;
+        justify-content: space-around;
 
-        height: 100vh;
-        /* Fill the viewport height. */
-
-        position: fixed;
-        /* Keep the menu in place while scrolling. */
-
-        top: 0;
-        /* Start at the top of the screen. */
-
-        left: 0;
-        /* Start at the left of the screen. */
-
-        background-color: white;
-        /* Give the menu a white background. */
-
-        z-index: 1000;
-        /* Place the menu above the other content. */
-
-        padding-top: 50px;
-        /* Add extra space at the top. */
     }
 
-    /* Highlight the active menu link. */
-    .menu1 .actif {
+    .menu1 a {
         color: black;
-        /* Make the active link black. */
+        padding: 10px;
     }
 
     /* Remove borders and give buttons a white background. */
@@ -1311,12 +1216,6 @@ footer a {
         /* Make links bold. */
     }
 
-    nav a:hover {
-        color: rgb(0, 0, 0);
-        /* Change the link color when hovered over. */
-
-    }
-
     /* Add spacing above the main heading on mobile. */
     h1 {
         margin-top: 10px;
@@ -1324,11 +1223,7 @@ footer a {
         font-size: 2em;
     }
 
-    /* Make mobile navigation links white. */
-    nav a {
-        color: rgb(0, 0, 0);
-        /* Improve contrast against the black background. */
-    }
+
 
 
     /* =================================================
@@ -1362,13 +1257,8 @@ footer a {
 
     /* =====================================================
        8. INTRO PAGE LAYOUT
-       ===================================================== */
+    ==================================================== */
 
-    /* =====================================================
-   8. IMAGE BANNER
-   ===================================================== */
-
-    /* The container creates a positioning context for the text */
     .banner-container {
         position: relative;
         top: 0;
@@ -1378,7 +1268,6 @@ footer a {
         margin: 0 auto;
         /* Centers the banner on the page */
         overflow: hidden;
-
         margin-bottom: 1.5em;
     }
 
@@ -1394,9 +1283,8 @@ footer a {
         position: absolute;
 
         /* Centering formula */
-        top: 50%;
         left: 50%;
-        bottom: 50%;
+        bottom: 20%;
         right: 50%;
 
 
@@ -1408,41 +1296,16 @@ footer a {
         /* Prevents text from touching edge of image */
 
         /* Optional: Adds a dark tint box to ensure readability */
-        background-color: rgba(0, 0, 0, 0.5);
+        background-color: rgba(0, 0, 0, 0.1);
         padding: 0px;
         border-radius: 8px;
     }
 
-
-    /* Image of mayor. */
-    .left_mayor {
-
-        width: 30%;
-
-        max-width: 100%;
-
-        margin: 0;
-        /* Remove outer spacing. */
-
-        padding: 0;
-        /* Remove inner spacing. */
-    }
-
-    .intro_text {
-
-        margin-top: auto;
-
-        margin: 0;
-        /* Remove outer spacing. */
-
-        padding: 0;
-        /* Remove inner spacing. */
-
-        font-size: 1.2em;
-        /* Increase the text size by 20%. */
-
-        line-height: 1.5em;
-        /* Add vertical space between lines for readability. */
+    .pict .left_mayor,
+    .pict .intro_text {
+        align-content: center;
+        grid-column: 1 / -1;
+        grid-row: auto;
     }
 
     .intro_text p {
@@ -1450,9 +1313,171 @@ footer a {
         /* Remove the top margin from story paragraphs. */
     }
 
-    /* =================================================
-   19. TWO-COLUMN MOBILE IMAGE GRID
-   ================================================= */
+    /* =====================================================
+       8. NAV IMAGE BANNER
+    ===================================================== */
+
+    /* The container creates a positioning context for the text */
+    .nav-banner-container {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 250px;
+        margin: 0 auto;
+        /* Centers the banner on the page */
+        overflow: hidden;
+
+        margin-bottom: 0;
+    }
+
+    /* Makes sure the image scales responsively */
+    .nav-banner-image {
+        display: block;
+        width: 100%;
+        height: 200px;
+        object-position: center;
+    }
+
+    /* =====================================================
+       8. HISTORY PAGE LAYOUT
+       ===================================================== */
+
+    .history_h2 {
+
+        text-align: left;
+        /* Align the main heading to the left. */
+        font-size: 2em;
+        /* Make the heading four times the base font size. */
+        color: #000000;
+        margin-bottom: 1em;
+        /* Add space below the heading. */
+
+    }
+
+    .pict .left_statue,
+    .pict .history_text {
+        align-content: center;
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+    /* =====================================================
+       8. POLITICS PAGE LAYOUT
+       ===================================================== */
+
+    .politics_h2 {
+
+
+        text-align: left;
+        /* Align the main heading to the left. */
+
+        font-size: 2em;
+        /* Make the heading four times the base font size. */
+
+        color: #000000;
+
+        margin-top: 6em;
+        margin-bottom: 1em;
+        /* Add space below the heading. */
+
+    }
+
+    .pict .politics_a,
+    .pict .politics_b {
+        align-content: center;
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+    .pict .center_graph {
+        grid-column: 1 / -1 !important;
+        justify-self: center;
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .pict .center_graph img {
+        height: auto;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+
+    /* =====================================================
+       9. WILDLIFE PAGE LAYOUT
+       ===================================================== */
+
+    .pict {
+        display: grid;
+        /* Turn the container into a CSS Grid layout. */
+
+        grid-template-columns: repeat(12, 1fr);
+        /* Create 12 equally sized columns. */
+
+        gap: 0;
+        /* Remove spaces between grid items. */
+
+        margin: 0;
+        /* Remove outer margins. */
+
+        padding: 0;
+        /* Remove inner spacing. */
+    }
+
+    .main {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        padding-right: 0;
+    }
+
+    .im {
+        width: 100%;
+        /* Fill the available width of the grid cell. */
+
+        height: auto;
+        /* Allow the image height to adjust automatically. */
+
+        aspect-ratio: 1 / 1;
+        /* Request a square image area. */
+
+        object-fit: cover;
+        /* Fill the area without stretching the image.
+           The image may be cropped to fit. */
+
+        box-sizing: border-box;
+        /* Include padding and borders in the element dimensions. */
+
+        display: block;
+        /* Remove the extra baseline space below inline images. */
+    }
+
+    /* =====================================================
+   8. TOURISM PAGE LAYOUT
+   ===================================================== */
+
+    .tourism_h2 {
+        margin-top: 1em;
+        transform: rotate(5deg);
+    }
+
+    .pict .hotel1,
+    .pict .tourism_text,
+    .pict .hotel2 {
+        align-content: center;
+        grid-column: 1 / -1;
+        grid-row: auto;
+        padding: 5px;
+    }
+
+    .bbutton {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        justify-self: center;
+    }
+
+    /* =====================================================
+       8. IMAGE STUFF
+       ===================================================== */
 
     .pict {
         display: grid;
@@ -1470,14 +1495,6 @@ footer a {
         align-items: start;
     }
 
-    /* Reset desktop positioning and constrain each grid item. 
-The special character ^ is called a caret. In CSS, when used inside an attribute selector, it means "starts with."
-^= — Means the attribute value must start with the specified text.
-
-^ = Beginning (starts with)
-$ = End (ends with)
-* = Anywhere (contains) */
-
     .pict figure,
     .pict [class^="im"] {
         grid-column: auto !important;
@@ -1492,7 +1509,12 @@ $ = End (ends with)
         padding: 0;
     }
 
-    /* Make images fit inside their columns. */
+    .pict .wildlife_text {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        padding-right: 0;
+    }
+
     .pict img {
         display: block;
 
@@ -1505,72 +1527,24 @@ $ = End (ends with)
         box-sizing: border-box;
     }
 
-    /* Prevent hover effects from creating horizontal overflow. */
     .pict figure:hover img,
     .pict .im:hover {
         transform: none;
     }
 
-    /* Keep hover text inside the image. */
+
     .pict .hover-text {
         max-width: calc(100% - 20px);
         box-sizing: border-box;
         white-space: normal;
     }
 
-    /* Apply only on smaller screens. */
+
     @media (max-width: 600px) {
         .pict {
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 5px;
         }
-    }
-
-
-    /* =================================================
-       20. MOBILE STORY LAYOUT
-       ================================================= */
-
-    .left_stories {
-        grid-column: 1 / 3;
-        /* Span both columns of the mobile grid. */
-
-        margin: 0;
-        /* Remove outer spacing. */
-
-        padding: 0;
-        /* Remove inner spacing. */
-    }
-
-    .stories {
-        grid-column: 1 / 3;
-        /* Make the story text span both columns. */
-
-        margin: 0;
-        /* Remove outer spacing. */
-
-        padding: 0;
-        /* Remove inner spacing. */
-
-        font-size: 1.2em;
-        /* Increase the story text size by 20%. */
-
-        line-height: 1.5em;
-        /* Add comfortable spacing between lines. */
-    }
-
-
-    /* =================================================
-       21. MOBILE BOOK GRID
-       ================================================= */
-
-    .books {
-        grid-template-columns: auto auto;
-        /* Create two columns sized according to their content
-           and the available space. */
-
-        gap: 16px;
-        /* Add 16px of space between the grid items. */
     }
 
 }

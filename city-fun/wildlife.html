@@ -1,34 +1,20 @@
 <!DOCTYPE html>
-<!-- Tells the browser that this document uses HTML5. -->
 
 <html lang="en">
-<!-- The page content is written in English. -->
 
 <head>
-    <!-- The head contains information about the page, not the visible page content. -->
 
-    <!-- Sets the character encoding so special characters display correctly. -->
     <meta charset="UTF-8">
 
-    <!-- The title appears in the browser tab. -->
-    <title>Welcome to XXX | Cart 211 final</title>
+    <title>Welcome to Heaven! | Cart 211 final</title>
 
-    <!-- A short description of the page used by search engines. -->
-    <meta name="description" content="Welcome to XXX! A fake city webpage for Cart 211 Fall 2026 final.">
+    <meta name="description" content="Welcome to Heaven! A fake city webpage for Cart 211 Fall 2026 final.">
 
-    <!-- Adds a small icon to the browser tab. -->
-    <link rel="icon" href="assets/favicon.ico">
-
-    <!-- Identifies the author and copyright information. -->
     <meta name="author" content="Charlotte Walsh">
     <meta name="copyright" content="© Charlotte Walsh, student project, 2026">
 
-    <!-- Connects this HTML file to the external CSS stylesheet. -->
-    <!-- The CSS controls colours, fonts, spacing, layout, and responsiveness. -->
     <link rel="stylesheet" href="default.css">
 
-    <!-- Makes the page adapt to the width of mobile devices. -->
-    <!-- Without this, mobile browsers may display the page as if it were desktop-sized. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,23 +29,14 @@
 </head>
 
 <body>
-    <!-- Everything inside the body is part of the visible webpage. -->
 
-    <!-- Main wrapper: groups the page content together. -->
-    <!-- CSS uses #wrapper to control the overall width and centre the content. -->
     <div id="wrapper">
 
-        <!-- HEADER: contains the navigation menu. -->
         <header>
-
-            <!-- NAV: contains links that help visitors move around the website. -->
             <nav>
 
-                <!-- Navigation links.
-                     CSS displays these horizontally on desktop
-                     and as a menu panel on smaller screens. -->
                 <div class="menu1">
-                    <!-- Reopens the Home page -->
+
                     <a href="wildlife.html" class="menuI">?</a>
 
                     <a href="tourism.html" class="menuI">Tourism</a>
@@ -70,24 +47,16 @@
 
             </nav>
         </header>
-        <!-- It's the goddamn banner image -->
+
         <div class="nav-banner-container">
             <img src="assets/city.jpg" alt="Banner Image" class="banner-image">
         </div>
 
-        <!-- IMAGE GALLERY:
-                     The pict class creates the CSS Grid layout.
-                     Each figure is one gallery item.
-                     Classes im1 through im14 let CSS position images
-                     at different sizes to create an asymmetrical collage. -->
-        <!-- H1 is the main heading of the page. -->
-        <!-- A page generally uses one main H1 heading. -->
         <h2 class="history_h2">Wildlife</h2>
         <div class="pict">
 
             <div class="wildlife_text">
-                <!-- Introductory paragraph.
-                             The intro class lets CSS apply specific font and spacing styles. -->
+
                 <p>
                     Here in Heaven City, we pride ourselves on the respectful relationship we have with our wildlife.
                     Full of incredible
@@ -108,113 +77,94 @@
                 </p>
             </div>
 
-            <!-- FIGURE 1: image, link, and caption. -->
             <figure class="im1">
-                <!-- Clicking the image opens the linked HTML page. -->
                 <img src="assets/crow.jpg" class="im" alt="Crow portrait">
                 <div class="hover-text">Common Crow</div>
             </figure>
 
-            <!-- FIGURE 2 -->
             <figure class="im2">
-
                 <img src="assets/sparrow.jpg" class="im" alt="Sparrow portrait">
-
                 <div class="hover-text">Sparrow</div>
             </figure>
 
-            <!-- FIGURE 3 -->
             <figure class="im3">
-
-                <img src="assets/loon.jpg" class="im" alt="Loon portrait">
+                <a href="https://www.youtube.com/shorts/xfmvQJ-Nitk?feature=share">
+                    <img src="assets/loon.jpg" class="im" alt="Loon portrait">
                 </a>
                 <div class="hover-text">Heaven doesn't exist</div>
             </figure>
 
-            <!-- FIGURE 4 -->
             <figure class="im4">
                 <img src="assets/brokenlink.jpg" class="im" alt="Missing image">
             </figure>
 
-            <!-- FIGURE 5 -->
             <figure class="im5">
                 <img src="assets/raccoon.jpg" class="im" alt="Raccoon portrait">
-                </a>
                 <div class="hover-text">Raccoon</div>
             </figure>
 
-            <!-- FIGURE 6 -->
             <figure class="im6">
                 <img src="assets/squirrel.jpg" class="im" alt="Squirrel portrait">
                 </a>
                 <div class="hover-text">Squirrel</div>
             </figure>
 
-            <!-- FIGURE 7 -->
             <figure class="im7">
                 <img src="assets/mouse.jpg" class="im" alt="Mouse portrait">
                 </a>
                 <div class="hover-text">Mouse</div>
             </figure>
 
-            <!-- FIGURE 8 -->
             <figure class="im8">
                 <img src="assets/skunk.jpg" class="im" alt="Skunk portrait">
                 </a>
                 <div class="hover-text">Skunk</div>
             </figure>
 
-            <!-- FIGURE 9 -->
             <figure class="im9">
                 <img src="assets/duck.jpg" class="im" alt="Duck portrait">
                 </a>
                 <div class="hover-text">Duck</div>
             </figure>
 
-            <!-- FIGURE 10 -->
             <figure class="im10">
                 <img src="assets/bee.jpg" class="im" alt="Carpenter Bee portrait">
                 </a>
                 <div class="hover-text">Carpenter Bee</div>
             </figure>
 
-            <!-- FIGURE 11 -->
             <figure class="im11">
                 <img src="assets/ladybug.jpg" class="im" alt="Ladybug portrait">
                 </a>
                 <div class="hover-text">Ladybug</div>
             </figure>
 
-            <!-- FIGURE 12 -->
             <figure class="im12">
                 <img src="assets/worm.jpg" class="im" alt="Earth worm portrait">
                 </a>
                 <div class="hover-text">Earth Worm</div>
             </figure>
 
-            <!-- FIGURE 13 -->
             <figure class="im13">
                 <img src="assets/fox.jpg" class="im" alt="Red fox portrait">
                 </a>
                 <div class="hover-text">Red Fox</div>
             </figure>
 
-            <!-- FIGURE 14 -->
             <figure class="im14">
-                <img src="assets/lynx.jpg" class="im" alt="Lynx portrait">
                 <a
-                    href="https://packaged-media.redd.it/ibr17xyoyfqg1/pb/m2-res_1280p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1795057200&s=67951d43980583c1099bb524f30d73c54e062a0a"></a>
+                    href="https://packaged-media.redd.it/ibr17xyoyfqg1/pb/m2-res_1280p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1795057200&s=67951d43980583c1099bb524f30d73c54e062a0a">
+                    <img src="assets/lynx.jpg" class="im" alt="Lynx portrait">
+                </a>
                 <div class="hover-text">Canadian Lynx</div>
             </figure>
 
-            <!-- FIGURE 15 -->
             <figure class="im15">
                 <img src="assets/wolf.jpg" class="im" alt="Black wolf portrait">
                 </a>
                 <div class="hover-text">Wolf</div>
             </figure>
 
-            <!-- FIGURE 16 -->
             <figure class="im16">
                 <img src="assets/hare.jpg" class="im" alt="Hare portrait">
                 </a>
@@ -222,25 +172,19 @@
             </figure>
         </div>
 
-        <!-- FOOTER: contains social media icons and project credits. -->
         <footer>
-
-            <!-- Credits identify the course project and source material. -->
             <div class="credits">
                 <p>
-                    © Charlotte Walsh, Cart 211, Fall 2026, final project,
+                    © Charlotte Walsh, Cart 211, Fall 2026, final project
 
                 </p>
             </div>
 
     </div>
-    <!-- End of social section. -->
 
     </footer>
-    <!-- End of footer. -->
 
     </div>
-    <!-- End of the main wrapper. -->
 
 </body>
 
