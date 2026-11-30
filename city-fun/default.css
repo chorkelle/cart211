@@ -49,6 +49,8 @@ body {
 }
 
 h1 {
+    font-family: 'Public Sans',
+        sans-serif;
     text-align: center;
     font-size: 4em;
     color: #fefefe;
@@ -56,20 +58,13 @@ h1 {
 }
 
 header h2 {
+    font-family: 'Public Sans',
+        sans-serif;
     margin-top: 0px;
-    /* Remove space above the heading. */
-
     margin-bottom: 30px;
-    /* Add space below the heading. */
-
     text-align: right;
-    /* Align the heading to the right. */
-
     font-size: 20px;
-    /* Set the font size to 20 pixels. */
-
     color: darkgray;
-    /* Use dark gray text. */
 }
 
 figure {
@@ -101,6 +96,8 @@ figure {
 
 
 header h3 {
+    font-family: 'Public Sans',
+        sans-serif;
     margin-top: 0px;
     /* Remove space above the heading. */
 
@@ -280,19 +277,12 @@ footer a {
    8. INTRO PAGE LAYOUT
    ===================================================== */
 
-/* Image of mayor. */
 .left_mayor {
     grid-column: 1 / 6;
-    /* Span five grid columns, from line 1 to line 6. */
     grid-row: 1/6;
-
     width: 100%;
-
     margin: 0;
-    /* Remove outer spacing. */
-
     padding: 0;
-    /* Remove inner spacing. */
 }
 
 .intro_text {
@@ -350,6 +340,9 @@ footer a {
 
 .history_h2 {
 
+    font-family: 'Public Sans',
+        sans-serif;
+
     text-align: left;
     /* Align the main heading to the left. */
 
@@ -405,51 +398,28 @@ footer a {
    ===================================================== */
 
 .politics_h2 {
-
-
     text-align: left;
-    /* Align the main heading to the left. */
-
     font-size: 2em;
-    /* Make the heading four times the base font size. */
-
     color: #000000;
-
     margin-top: 1em;
     margin-bottom: 1em;
-    /* Add space below the heading. */
-
 }
 
-/* Image of statue. */
 .center_graph {
     grid-column: 5 / 9;
-    /* Span five grid columns, from line 1 to line 6. */
     grid-row: 1/6;
     margin: 0;
-    /* Remove outer spacing. */
-
+    margin-top: 100px;
     padding: 0;
-    /* Remove inner spacing. */
 }
 
 .politics_a {
     grid-column: 1 / 4;
-    /* Span columns 7 through 12. */
-
     grid-row: 1/4;
-
     margin: 0;
-    /* Remove outer spacing. */
-
     padding: 0;
-    /* Remove inner spacing. */
-
     font-size: 1.2em;
-    /* Increase the text size by 20%. */
-
     line-height: 1.5em;
-    /* Add vertical space between lines for readability. */
 }
 
 .politics_b {
@@ -857,15 +827,16 @@ footer a {
     /* Span columns 7 through 12. */
 
     grid-row: 5 /8;
-    display: inline-block;
+    background-color: #ddd;
+    border: none;
+    color: black;
     padding: 10px 20px;
-    background-color: #b8b8b8;
-    color: rgb(0, 0, 0);
-    text-decoration: none;
-    /* Removes the underline */
-    border-radius: 4px;
-    font-family: sans-serif;
     text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 16px;
 }
 
 .bbutton:hover {
@@ -910,15 +881,16 @@ footer a {
 
 .booking-sheet {
     width: 300px;
-    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 3px 0 rgba(9, 49, 5, 0.3);
     background: white;
     padding: 20px;
     margin: 8% auto 0;
     text-align: center;
+    border-radius: 16px;
 }
 
 .booking-form {
-    margin-top: 50px;
+    margin-top: 20px;
 }
 
 .booking-box {
@@ -926,7 +898,26 @@ footer a {
     margin: 15px;
 }
 
+.booking-info {
+    background-color: #ddd;
+    border: none;
+    height: 30px;
+    border-radius: 16px;
+    margin: 15px;
+    text-decoration: none;
+    text-align: center;
+}
+
 .booking-button {
+    background-color: #ddd;
+    border: none;
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 16px;
     padding: 20px;
     margin-top: 20px;
 }
@@ -936,31 +927,17 @@ footer a {
    ===================================================== */
 
 .review_h2 {
-
     text-align: left;
-    /* Align the main heading to the left. */
-
     font-size: 2em;
-    /* Make the heading four times the base font size. */
-
     color: #000000;
-
     margin-bottom: 1em;
-    /* Add space below the heading. */
-
 }
 
-/* Image of statue. */
 .left_review {
-
     grid-column: 1 / 4;
-    /* Span five grid columns, from line 1 to line 6. */
     grid-row: 1/4;
     margin: 0;
-    /* Remove outer spacing. */
-
     padding: 0;
-    /* Remove inner spacing. */
 }
 
 /* Image of statue. */
@@ -1397,23 +1374,6 @@ footer a {
        8. POLITICS PAGE LAYOUT
        ===================================================== */
 
-    .politics_h2 {
-
-
-        text-align: left;
-        /* Align the main heading to the left. */
-
-        font-size: 2em;
-        /* Make the heading four times the base font size. */
-
-        color: #000000;
-
-        margin-top: 6em;
-        margin-bottom: 1em;
-        /* Add space below the heading. */
-
-    }
-
     .pict .politics_a,
     .pict .politics_b {
         align-content: center;
@@ -1426,6 +1386,7 @@ footer a {
         justify-self: center;
         width: 100%;
         max-width: 600px;
+        margin-top: 20px;
     }
 
     .pict .center_graph img {
@@ -1440,19 +1401,10 @@ footer a {
 
     .pict {
         display: grid;
-        /* Turn the container into a CSS Grid layout. */
-
         grid-template-columns: repeat(12, 1fr);
-        /* Create 12 equally sized columns. */
-
         gap: 0;
-        /* Remove spaces between grid items. */
-
         margin: 0;
-        /* Remove outer margins. */
-
         padding: 0;
-        /* Remove inner spacing. */
     }
 
     .main {
