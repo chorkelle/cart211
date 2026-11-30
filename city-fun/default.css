@@ -334,7 +334,6 @@ footer a {
     /* Centers the banner on the page */
     overflow: hidden;
 
-    margin-bottom: -9em;
 }
 
 /* Makes sure the image scales responsively */
@@ -416,7 +415,7 @@ footer a {
 
     color: #000000;
 
-    margin-top: 6em;
+    margin-top: 1em;
     margin-bottom: 1em;
     /* Add space below the heading. */
 
@@ -795,7 +794,7 @@ footer a {
 
     color: #000000;
 
-    margin-top: 5em;
+    margin-top: 1em;
     margin-bottom: 1em;
     /* Add space below the heading. */
 
@@ -1301,17 +1300,31 @@ footer a {
         border-radius: 8px;
     }
 
-    .pict .left_mayor,
     .pict .intro_text {
         align-content: center;
         grid-column: 1 / -1;
         grid-row: auto;
+        order: 1;
     }
 
-    .intro_text p {
-        margin-top: auto;
-        /* Remove the top margin from story paragraphs. */
+    .pict .left_mayor {
+        align-content: center;
+        grid-column: 1 / -1;
+        grid-row: auto;
+        order: 2;
+        grid-column: 1 / -1 !important;
+        justify-self: center;
+        width: 100%;
+        max-width: 600px;
     }
+
+    .pict .left_mayor img {
+        height: auto;
+        aspect-ratio: auto;
+        object-fit: contain;
+        margin-bottom: 1em;
+    }
+
 
     /* =====================================================
        8. NAV IMAGE BANNER
@@ -1355,11 +1368,29 @@ footer a {
 
     }
 
-    .pict .left_statue,
     .pict .history_text {
         align-content: center;
         grid-column: 1 / -1;
         grid-row: auto;
+        order: 1;
+    }
+
+    .pict .left_statue {
+        align-content: center;
+        grid-column: 1 / -1;
+        grid-row: auto;
+        grid-column: 1 / -1 !important;
+        justify-self: center;
+        width: 100%;
+        max-width: 600px;
+        order: 2;
+    }
+
+    .pict .left_statue img {
+        height: auto;
+        aspect-ratio: auto;
+        object-fit: contain;
+        margin-bottom: 1em;
     }
 
     /* =====================================================
