@@ -942,18 +942,24 @@ footer a {
 .review_text_2 {
     grid-column: 1 / 8;
 
-    grid-row: 6 / 10;
+    grid-row: 6 / 12;
 
     margin-top: 10px;
 
     padding: 0;
     /* Remove inner spacing. */
 
+    text-align: right;
+
     font-size: 1.2em;
     /* Increase the text size by 20%. */
 
     line-height: 1.5em;
     /* Add vertical space between lines for readability. */
+}
+
+.checked {
+    color: orange;
 }
 
 .review_text_3 {
