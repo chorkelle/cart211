@@ -34,17 +34,15 @@
         <!-- BACKGROUND IMAGE -->
         <div>
             <figure class="background-photo_booking">
-                <img style="opacity: 15%;" src="assets/eyeball.jpg" class="booking_im" alt="City landscape portait">
+                <img style="opacity: 20%;" src="assets/eyeball.jpg" class="booking_im" alt="City landscape portait">
             </figure>
         </div>
 
         <header>
 
             <nav>
-
                 <div class="menu1">
-
-                    <a href="reviews.html" class="menuI">?</a>
+                    <a href="photo.html" class="menuI">?</a>
                 </div>
 
             </nav>
@@ -68,8 +66,7 @@
                         <span class="fa fa-star checked"></span>
                         <span class="fa fa-star checked"></span>
                         <span class="fa fa-star checked"></span>
-                        <p>
-                            "I found the love of my life in Heaven City and I've never been happier!" - Apollo D. Locke.
+                        <p id="demo">
                         </p>
                     </div>
                 </div>
@@ -121,6 +118,20 @@
 
             </article>
         </section>
+
+        <script>
+            var i = 0;
+            var txt = "I found the love of my life in Heaven City and I've never been happier! - Apollo D. Locke. "; /* "I found the love of my life in Heaven City and I've never been happier!" - Apollo D. Locke. */
+            var speed = 50; /* The speed/duration of the effect in milliseconds */
+
+            function typeWriter() {
+                if (i < txt.length) {
+                    document.getElementById("demo").innerHTML += txt.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, speed);
+                }
+            }
+        </script>
 
         <footer>
             <div class="credits">
