@@ -1053,10 +1053,16 @@ footer a {
     max-width: 300px;
 }
 
+.callout-top {
+    top: 35px;
+    bottom: auto;
+}
+
 /* Callout header */
 .callout-header {
+    position: relative;
     padding: 25px 15px;
-    background: #0e3217;
+    background: #29322b;
     font-size: 30px;
     color: white;
 }
@@ -1064,22 +1070,26 @@ footer a {
 /* Callout container/body */
 .callout-container {
     padding: 15px;
-    background-color: #caefc9;
+    background-color: #d1d7d1;
     color: black
 }
 
-/* Close button */
-.closebtn {
+/* Callout move button */
+.closebutton {
     position: absolute;
     top: 5px;
     right: 15px;
     color: white;
-    font-size: 30px;
+    font: inherit;
+    font-size: 16px;
     cursor: pointer;
+    background: transparent;
+    border: 0;
+    padding: 4px;
 }
 
 /* Change color on mouse-over */
-.closebtn:hover {
+.closebutton:hover {
     color: lightgrey;
 }
 

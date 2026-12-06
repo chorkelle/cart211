@@ -94,6 +94,25 @@
             </article>
         </section>
 
+        <div class="callout">
+            <div class="callout-header">
+                Book with us!
+                <button class="closebutton" type="button" onclick="moveCallout()">&times;</button>
+            </div>
+            <div class="callout-container">
+                <p style="text-align:center;">Want to try a piece of Heaven?
+                    <a href="welcome.html">Book with us</a> today!
+                </p>
+            </div>
+        </div>
+
+        <script>
+            function moveCallout() {
+                document.querySelector(".callout").classList.toggle("callout-top");
+            }
+        </script>
+
+
         <footer>
             <div class="credits">
                 <p>

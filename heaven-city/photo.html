@@ -97,17 +97,26 @@
                 <img src="assets/clouds.jpg" class="im" alt="Heaven Portrait">
                 </a>
             </figure>
-
         </div>
+
         <div class="callout">
-            <div class="callout-header">Photos From You!</div>
-            <span class="closebtn" onclick="this.parentElement.style.display='none';">&times;</span>
+            <div class="callout-header">
+                Photos From You!
+                <button class="closebutton" type="button" onclick="moveCallout()">&times;</button>
+            </div>
             <div class="callout-container">
                 <p style="text-align:center;">Here are some of the lovely photos submitted by our beloved citizens!
                     <a href="welcome.html">Join us</a> to become a member of our glorious community!
                 </p>
             </div>
         </div>
+
+        <script>
+            function moveCallout() {
+                document.querySelector(".callout").classList.toggle("callout-top");
+            }
+        </script>
+
         <footer>
             <div class="credits">
                 <p>

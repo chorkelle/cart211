@@ -121,8 +121,8 @@
 
         <script>
             var i = 0;
-            var txt = "I found the love of my life in Heaven City and I've never been happier! - Apollo D. Locke. "; /* "I found the love of my life in Heaven City and I've never been happier!" - Apollo D. Locke. */
-            var speed = 50; /* The speed/duration of the effect in milliseconds */
+            var txt = "I found the love of my life in Heaven City and I've never been happier! - Apollo D. Locke."; /* "I found the love of my life in Heaven City and I've never been happier!" - Apollo D. Locke. */
+            var speed = 100; /* The speed/duration of the effect in milliseconds */
 
             function typeWriter() {
                 if (i < txt.length) {
@@ -131,6 +131,8 @@
                     setTimeout(typeWriter, speed);
                 }
             }
+
+            typeWriter();
         </script>
 
         <footer>
