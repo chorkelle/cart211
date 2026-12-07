@@ -67,8 +67,11 @@
                             <span class="fa fa-star checked"></span>
                         </div>
 
-                        <!-- Typewriter text Review -->
-                        <p id="demo">
+                        <p>
+                            <span class="typewriter">
+                                I found the love of my life in Heaven City and I've never been happier! - Apollo D.
+                                Locke.
+                            </span>
                         </p>
                     </div>
                 </div>
@@ -92,15 +95,22 @@
 
                         <!-- Review -->
                         <p>
-                            "Heaven City is wonderful! This city raised me up to be the person I am today, I owe my life
-                            to
-                            Heaven and the communities that make it!" - Paige Evers.
+                            <span class="typewriter">
+                                "Heaven City is wonderful! This city raised me up to be the person I am today, I owe my
+                                life
+                                to
+                                Heaven and the communities that make it!" - Paige Evers.
+                            </span>
                         </p>
                         <!-- Weird review -->
                         <p style="transform: rotate(-287deg); margin-top: -30px;">
-                            "Heaven City is wonderful! This city raised me up to be the person I am today, I owe my life
-                            to
-                            Heaven and the communities that make it!" - Paige Evers.
+                            <span class="typewriter">
+                                "Heaven City is wonderful! Heaven City Heaven This city raised me up to be the person I
+                                am today, I owe my
+                                life
+                                to
+                                Heaven and Heaven the communities that make it Heaven!" - Heaven.
+                            </span>
                         </p>
                     </div>
                 </div>
@@ -124,8 +134,11 @@
                         </div>
                         <!-- Review -->
                         <p>
-                            "I love Heaven City. I've been here for one hundred years now and I just can't get enough of
-                            the people here." - <a href="photo.html" class="menuI">?</a>
+                            <span class="typewriter">
+                                "I love Heaven City. I've been here for one hundred years now and I just can't get
+                                enough of
+                                the people here." -
+                            </span><a href="photo.html" class="menuI">?</a>
                         </p>
                     </div>
                 </div>
@@ -134,19 +147,25 @@
         </section>
 
         <script>
-            var i = 0;
-            var txt = "I found the love of my life in Heaven City and I've never been happier! - Apollo D. Locke."; /* "I found the love of my life in Heaven City and I've never been happier!" - Apollo D. Locke. */
-            var speed = 100; /* The speed/duration of the effect in milliseconds */
+            // Makes typewriter effect applicable to all of the review texts under the class "typewriter"
+            if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                document.querySelectorAll(".typewriter").forEach((element) => {
+                    const text = element.textContent;
+                    let index = 0;
+                    element.textContent = "";
 
-            function typeWriter() {
-                if (i < txt.length) {
-                    document.getElementById("demo").innerHTML += txt.charAt(i);
-                    i++;
-                    setTimeout(typeWriter, speed);
-                }
+                    // Write the text
+                    function typeNextCharacter() {
+                        element.textContent += text.charAt(index++);
+                        // Controls the time/ speed
+                        if (index < text.length) {
+                            window.setTimeout(typeNextCharacter, 45);
+                        }
+                    }
+
+                    typeNextCharacter();
+                });
             }
-
-            typeWriter();
         </script>
 
         <footer>
