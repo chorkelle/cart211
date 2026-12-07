@@ -161,6 +161,14 @@ footer a {
     margin-bottom: 4em;
 }
 
+.banner-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+
 .banner-image {
     display: block;
     width: 100%;
@@ -180,9 +188,13 @@ footer a {
     text-align: center;
     width: 80%;
 
-    background-color: rgba(0, 0, 0, 0.5);
     padding: 20px;
     border-radius: 8px;
+    z-index: 1;
+}
+
+.banner-text h1 {
+    margin: 0;
 }
 
 /* =====================================================
@@ -900,13 +912,12 @@ footer a {
     .banner-text {
         position: absolute;
         left: 50%;
-        bottom: 20%;
-        right: 50%;
+        top: 50%;
+        bottom: auto;
         color: #ffffff;
         text-align: center;
         height: auto;
         width: 80%;
-        background-color: rgba(0, 0, 0, 0.1);
         padding: 0px;
         border-radius: 8px;
     }
