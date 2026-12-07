@@ -941,8 +941,8 @@ footer a {
         background: transparent;
 
         justify-content: space-around;
-        margin-left: 50%;
-        margin-right: 50%;
+        margin-left: 0;
+        margin-right: 0;
     }
 
     .menu1 a {
@@ -956,6 +956,7 @@ footer a {
     }
 
     nav {
+        grid-template-columns: 1fr;
         align-items: center;
         font-size: 1em;
         margin-top: 30px;
