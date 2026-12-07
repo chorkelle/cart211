@@ -892,7 +892,7 @@ footer a {
 }
 
 /* =====================================================
-   8. REVIEWS PAGE LAYOUT
+   8. REVIEWS PAGE STYLING
    ===================================================== */
 
 .review_h2 {
@@ -905,22 +905,23 @@ footer a {
 .left_review {
     grid-column: 1 / 4;
     grid-row: 1/4;
+
     margin: 0;
     padding: 0;
 }
 
-/* Image of statue. */
 .right_review {
     grid-column: 10 /13;
     grid-row: 5 /9;
+
     margin: 0;
     padding: 0;
 }
 
-/* Image of statue. */
 .left_review_2 {
     grid-column: 1 / 4;
     grid-row: 10 / 14;
+
     margin: 0;
     padding: 0;
 }
@@ -928,34 +929,22 @@ footer a {
 .review_text_1 {
     grid-column: 5 / 13;
     grid-row: 1/4;
-    margin: 0;
-    /* Remove outer spacing. */
-    padding: 0;
-    /* Remove inner spacing. */
-    font-size: 1.2em;
-    /* Increase the text size by 20%. */
 
+    margin: 0;
+    padding: 0;
+    font-size: 1.2em;
     line-height: 1.5em;
-    /* Add vertical space between lines for readability. */
 }
 
 .review_text_2 {
     grid-column: 1 / 8;
-
     grid-row: 6 / 12;
 
     margin-top: 10px;
-
     padding: 0;
-    /* Remove inner spacing. */
-
     text-align: right;
-
     font-size: 1.2em;
-    /* Increase the text size by 20%. */
-
     line-height: 1.5em;
-    /* Add vertical space between lines for readability. */
 }
 
 .checked {
@@ -963,88 +952,54 @@ footer a {
 }
 
 .review_text_3 {
-
     grid-column: 5 / 13;
-
     grid-row: 11/14;
 
     margin: 0;
-    /* Remove outer spacing. */
-
     padding: 0;
-    /* Remove inner spacing. */
-
     font-size: 1.2em;
-    /* Increase the text size by 20%. */
-
     line-height: 1.5em;
-    /* Add vertical space between lines for readability. */
 }
 
 .review_text p {
     margin-top: 0;
-    /* Remove the top margin from story paragraphs. */
 }
 
 /* =====================================================
-   10. FIRST AND SECOND ROWS
+   PHOTO PAGE STYLING
    ===================================================== */
 
-/* Image 1: upper-left position. */
 .photo1 {
     grid-column: 1 / 3;
-    /* Span three columns. */
-
     grid-row: 1 / 3;
-    /* Span two rows. */
 }
 
-/* Image 2: beside image 1. */
 .photo2 {
     grid-column: 4 / 7;
-    /* Span the next three columns. */
-
     grid-row: 8/ 11;
-    /* Span the same two rows. */
 }
 
-/* Image 3: large rectangle on the right. */
 .photo3 {
     grid-column: 9 / 11;
-    /* Span six columns. */
-
     grid-row: 1 / 5;
-    /* Span four rows. */
 }
 
-/* Image 3: large rectangle on the right. */
 .photo4 {
     grid-column: 9 / 11;
-    /* Span six columns. */
-
     grid-row: 6 / 9;
-    /* Span four rows. */
 }
 
-/* Image 3: large rectangle on the right. */
 .photo5 {
     grid-column: 10 / 13;
-    /* Span six columns. */
-
     grid-row: 8 / 10;
-    /* Span four rows. */
 }
 
-/* Image 3: large rectangle on the right. */
 .photo6 {
     grid-column: 4/ 7;
-    /* Span six columns. */
-
     grid-row: 3 / 7;
-    /* Span four rows. */
 }
 
-/* Callout box - fixed position at the bottom of the page */
+/* Pop-up box styling */
 .callout {
     position: fixed;
     bottom: 35px;
@@ -1058,7 +1013,7 @@ footer a {
     bottom: auto;
 }
 
-/* Callout header */
+/* Pop up box */
 .callout-header {
     position: relative;
     padding: 25px 15px;
@@ -1067,14 +1022,14 @@ footer a {
     color: white;
 }
 
-/* Callout container/body */
+/* Pop-up box */
 .callout-container {
     padding: 15px;
     background-color: #d1d7d1;
     color: black
 }
 
-/* Callout move button */
+/* Moves the button instead of closing the popup */
 .closebutton {
     position: absolute;
     top: 5px;
@@ -1088,7 +1043,6 @@ footer a {
     padding: 4px;
 }
 
-/* Change color on mouse-over */
 .closebutton:hover {
     color: lightgrey;
 }
@@ -1116,51 +1070,40 @@ footer a {
 }
 
 /* =====================================================
-   16. CREDITS
+   FOOTER CREDIT STYLING
    ===================================================== */
 
 .credits {
     margin-top: 10px;
-    /* Add space above the credits. */
-
     font-size: 1em;
-    /* Use the inherited font size. */
-
     width: 100%;
-    /* Allow the credits to fill the available width. */
 }
 
-
 /* =====================================================
-   17. RESPONSIVE DESIGN
+   MEDIA QUERY STYLING
    ===================================================== */
 
-/* Apply these styles when the screen is 1024px wide or less. */
+/* Changes the styling on screens 1024px and smaller */
 @media (max-width: 1024px) {
 
-
-    /* Set mobile menu link colors and decorations. */
     .menu1 a,
     .menu1 a:hover {
         text-decoration: none;
-        /* Remove link underlines. */
-
         color: rgb(255, 255, 255);
-        /* Set links to gray. */
-
         background-color: transparent;
-        /* Keep link backgrounds transparent. */
     }
 
     .menu1 {
         display: flex;
         flex-direction: row;
-        position: static;
+
         width: 100%;
         height: auto;
         background: transparent;
-        justify-content: space-around;
 
+        justify-content: space-around;
+        margin-left: 50%;
+        margin-right: 50%;
     }
 
     .menu1 a {
@@ -1168,44 +1111,26 @@ footer a {
         padding: 10px;
     }
 
-    /* Remove borders and give buttons a white background. */
     button {
         border-width: 0px;
-        /* Remove the border. */
-
         background-color: white;
-        /* Set the background to white. */
     }
 
     nav {
-
         align-items: center;
-        /* Vertically center the contents. */
-
         font-size: 1em;
-        /* Enlarge the navigation text. */
-
         margin-top: 30px;
-        /* Add space above the navigation bar. */
-
         z-index: 1000;
     }
 
     nav a {
         text-decoration: none;
-        /* Remove the link underline. */
-
         color: black;
-        /* Make links black. */
-
         font-weight: bold;
-        /* Make links bold. */
     }
 
-    /* Add spacing above the main heading on mobile. */
     h1 {
         margin-top: 10px;
-        /* Add 50px of space above the heading. */
         font-size: 2em;
     }
 
@@ -1218,27 +1143,15 @@ footer a {
 
     #wrapper {
         margin-top: 500px;
-        /* This value is overridden by margin: 0 auto below. */
-
         position: relative;
-        /* Establish a positioning reference. */
-
         width: 90%;
-        /* Use 90% of the available width. */
-
         margin: 0 auto;
-        /* Center the wrapper and reset its top margin to zero. */
-
         float: none;
-        /* Prevent the wrapper from floating to one side. */
     }
 
     footer {
         margin-top: 40px;
-        /* Add space above the footer. */
-
         font-size: 12px;
-        /* Increase footer text to 12px. */
     }
 
     /* =====================================================
@@ -1252,36 +1165,25 @@ footer a {
         width: 100%;
         height: 100%;
         margin: 0 auto;
-        /* Centers the banner on the page */
         overflow: hidden;
         margin-bottom: 1.5em;
     }
 
-    /* Makes sure the image scales responsively */
     .banner-image {
         display: block;
         width: 100%;
         height: 100%;
     }
 
-    /* Positions the text box directly on top of the image */
     .banner-text {
         position: absolute;
-
-        /* Centering formula */
         left: 50%;
         bottom: 20%;
         right: 50%;
-
-
-        /* Text aesthetics & readability fixes */
         color: #ffffff;
         text-align: center;
         height: auto;
         width: 80%;
-        /* Prevents text from touching edge of image */
-
-        /* Optional: Adds a dark tint box to ensure readability */
         background-color: rgba(0, 0, 0, 0.1);
         padding: 0px;
         border-radius: 8px;
@@ -1317,7 +1219,6 @@ footer a {
        8. NAV IMAGE BANNER
     ===================================================== */
 
-    /* The container creates a positioning context for the text */
     .nav-banner-container {
         position: relative;
         top: 0;
@@ -1325,13 +1226,10 @@ footer a {
         width: 100%;
         height: 250px;
         margin: 0 auto;
-        /* Centers the banner on the page */
         overflow: hidden;
-
         margin-bottom: 0;
     }
 
-    /* Makes sure the image scales responsively */
     .nav-banner-image {
         display: block;
         width: 100%;
@@ -1344,15 +1242,10 @@ footer a {
        ===================================================== */
 
     .history_h2 {
-
         text-align: left;
-        /* Align the main heading to the left. */
         font-size: 2em;
-        /* Make the heading four times the base font size. */
         color: #000000;
         margin-bottom: 1em;
-        /* Add space below the heading. */
-
     }
 
     .pict .history_text {
@@ -1425,23 +1318,12 @@ footer a {
 
     .im {
         width: 100%;
-        /* Fill the available width of the grid cell. */
-
         height: auto;
-        /* Allow the image height to adjust automatically. */
-
         aspect-ratio: 1 / 1;
-        /* Request a square image area. */
 
         object-fit: cover;
-        /* Fill the area without stretching the image.
-           The image may be cropped to fit. */
-
         box-sizing: border-box;
-        /* Include padding and borders in the element dimensions. */
-
         display: block;
-        /* Remove the extra baseline space below inline images. */
     }
 
     /* =====================================================
@@ -1525,13 +1407,11 @@ footer a {
         transform: none;
     }
 
-
     .pict .hover-text {
         max-width: calc(100% - 20px);
         box-sizing: border-box;
         white-space: normal;
     }
-
 
     @media (max-width: 600px) {
         .pict {
