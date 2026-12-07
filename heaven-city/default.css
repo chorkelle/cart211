@@ -1,5 +1,5 @@
 /* =====================================================
-   GENERAL BODY STYLING
+             GENERAL BODY STYLING
    ===================================================== */
 
 body {
@@ -13,27 +13,7 @@ body {
 }
 
 /* =====================================================
-NAV MENU   ===================================================== */
-
-.menu1 {
-    padding: auto;
-    display: flex;
-    justify-content: space-around;
-    align-items: left;
-}
-
-.menu1 a {
-    display: block;
-
-    align-items: left;
-    /* Make each link a block-level element. */
-
-    color: #000000;
-}
-
-
-/* =====================================================
-   4. MAIN CONTENT AND HEADINGS
+            HEADING/ FIGURE STYLING
    ===================================================== */
 
 #wrapper {
@@ -69,174 +49,136 @@ header h3 {
     font-family: 'Public Sans',
         sans-serif;
     margin-top: 0px;
-    /* Remove space above the heading. */
-
     margin-bottom: 10px;
-    /* Add space below the heading. */
-
     text-align: left;
-    /* Align the heading to the left. */
-
     font-size: 20px;
-    /* Set the font size to 20 pixels. */
-
     color: darkgray;
-    /* Use dark gray text. */
 }
 
 
 /* =====================================================
-   5. NAVIGATION BAR
+            NAV STYLING
    ===================================================== */
 
 nav {
     display: grid;
-    /* Use CSS Grid to organize the navigation. */
-
     grid-template-columns: 10% 1fr;
-    /* First column: 60% of the grid width.
-       Second column: the remaining available space. */
 
     align-items: left;
-    /* Vertically center the contents. */
-
     font-size: 1em;
-    /* Enlarge the navigation text. */
-
     margin-top: 20px;
     margin-bottom: 20px;
 }
 
 nav a {
     text-decoration: none;
-    /* Remove the link underline. */
-
     color: rgb(0, 0, 0);
-    /* Make links black. */
-
     font-weight: bold;
 }
 
 nav a:hover {
     color: rgb(60, 81, 63);
-    /* Change the link color when hovered over. */
-
 }
+
+/* Even more nav styling */
 
 .menuI {
     padding: 9px;
     text-align: left;
-    /* Align this menu item to the right. */
     text-decoration: none;
 }
 
 .menuI_active {
     text-align: left;
-    /* Align the active menu item to the right. */
-
     color: gray;
-    /* Give the active item a gray color. */
+}
+
+.menu1 {
+    padding: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: left;
+}
+
+.menu1 a {
+    display: block;
+    align-items: left;
+    color: #000000;
 }
 
 
 /* =====================================================
-   6. SECTIONS AND ARTICLES
+            SECTIONS AND ARTICLES
    ===================================================== */
 
 section {
     margin-bottom: 30px;
-    /* Add space below each section. */
-
     text-align: justify;
-    /* Align the text along both edges where possible. */
 }
 
 
 article p:last-child {
     margin-bottom: 80px;
-    /* Add extra space below the final paragraph. */
 }
 
 article h3 {
     margin-bottom: 10px;
-    /* Add space below article headings. */
-
     color: darkgray;
-    /* Make article headings dark gray. */
 }
 
 
 /* =====================================================
-   7. FOOTER
+            FOOTER STYLING
    ===================================================== */
 
 footer {
     margin-top: 20px;
-    /* Add space above the footer. */
-
     min-height: 30px;
-    /* Make the footer at least 30px tall. */
-
     font-size: 10px;
-    /* Use small text for footer information. */
-
     font-weight: lighter;
-    /* Request a lighter font weight. */
-
     text-align: right;
-    /* Align footer content to the right. */
-
     font-style: italic;
-    /* Display footer text in italics. */
 }
 
 footer a {
     text-decoration: none;
-    /* Remove underlines from footer links. */
-
     color: black;
-    /* Make footer links black. */
 }
 
 
 /* =====================================================
-   8. HOMEPAGE IMAGE BANNER
+            HOMEPAGE IMAGE BANNER
    ===================================================== */
 
-/* The container creates a positioning context for the text */
+/* Home banner text container */
 .banner-container {
     position: relative;
     top: 0;
     left: 0;
     width: 100%;
     margin: 0 auto;
-    /* Centers the banner on the page */
     overflow: hidden;
-
     margin-bottom: 4em;
 }
 
-/* Makes sure the image scales responsively */
 .banner-image {
     display: block;
     width: 100%;
     height: 400px;
 }
 
-/* Positions the text box directly on top of the image */
+/* Styles banner text */
 .banner-text {
     position: absolute;
 
-    /* Centering formula */
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 
-    /* Text aesthetics & readability fixes */
+    /* Text colour */
     color: #ffffff;
     text-align: center;
     width: 80%;
-    /* Prevents text from touching edge of image */
 
     background-color: rgba(0, 0, 0, 0.5);
     padding: 20px;
@@ -244,12 +186,14 @@ footer a {
 }
 
 /* =====================================================
-   8. INTRO PAGE LAYOUT
+        HOMEPAGE STYLING
    ===================================================== */
 
+/* Mayor image */
 .left_mayor {
     grid-column: 1 / 6;
     grid-row: 1/6;
+
     width: 100%;
     margin: 0;
     padding: 0;
@@ -257,33 +201,23 @@ footer a {
 
 .intro_text {
     grid-column: 7 / 13;
-    /* Span columns 7 through 12. */
 
     margin-top: auto;
-
     margin: 0;
-    /* Remove outer spacing. */
-
     padding: 0;
-    /* Remove inner spacing. */
-
     font-size: 1.2em;
-    /* Increase the text size by 20%. */
-
     line-height: 1.5em;
-    /* Add vertical space between lines for readability. */
 }
 
 .intro_text p {
     margin-top: auto;
-    /* Remove the top margin from story paragraphs. */
 }
 
 /* =====================================================
-   8. NAV IMAGE BANNER
+            NAV IMAGE BANNER STYLING
    ===================================================== */
 
-/* The container creates a positioning context for the text */
+/* Nav banner text container */
 .nav-banner-container {
     position: relative;
     top: 0;
@@ -291,12 +225,10 @@ footer a {
     width: 100%;
     height: 250px;
     margin: 0 auto;
-    /* Centers the banner on the page */
     overflow: hidden;
-
 }
 
-/* Makes sure the image scales responsively */
+/* Nav banner image scaling for larger media sizes */
 .nav-banner-image {
     display: block;
     width: 100%;
@@ -305,66 +237,44 @@ footer a {
 }
 
 /* =====================================================
-   8. HISTORY PAGE LAYOUT
+            HISTORY PAGE STYLING
    ===================================================== */
 
 .history_h2 {
-
     font-family: 'Public Sans',
         sans-serif;
-
     text-align: left;
-    /* Align the main heading to the left. */
 
     font-size: 2em;
-    /* Make the heading four times the base font size. */
-
     color: #000000;
-
     margin-bottom: 1em;
-    /* Add space below the heading. */
-
 }
 
 /* Image of statue. */
 .left_statue {
-
     grid-column: 1 / 6;
-    /* Span five grid columns, from line 1 to line 6. */
     grid-row: 1/6;
-    margin: 0;
-    /* Remove outer spacing. */
 
+    margin: 0;
     padding: 0;
-    /* Remove inner spacing. */
 }
 
 .history_text {
     grid-column: 7 / 13;
-    /* Span columns 7 through 12. */
-
     grid-row: 1/4;
 
     margin: 0;
-    /* Remove outer spacing. */
-
     padding: 0;
-    /* Remove inner spacing. */
-
     font-size: 1.2em;
-    /* Increase the text size by 20%. */
-
     line-height: 1.5em;
-    /* Add vertical space between lines for readability. */
 }
 
 .history_text p {
     margin-top: 0;
-    /* Remove the top margin from story paragraphs. */
 }
 
 /* =====================================================
-   8. POLITICS PAGE LAYOUT
+            POLITICS PAGE LAYOUT STYLING
    ===================================================== */
 
 .politics_h2 {
@@ -378,6 +288,7 @@ footer a {
 .center_graph {
     grid-column: 5 / 9;
     grid-row: 1/6;
+
     margin: 0;
     margin-top: 100px;
     padding: 0;
@@ -386,6 +297,7 @@ footer a {
 .politics_a {
     grid-column: 1 / 4;
     grid-row: 1/4;
+
     margin: 0;
     padding: 0;
     font-size: 1.2em;
@@ -394,55 +306,31 @@ footer a {
 
 .politics_b {
     grid-column: 10 / 13;
-    /* Span columns 7 through 12. */
-
     grid-row: 1/4;
 
     margin: 0;
-    /* Remove outer spacing. */
-
     padding: 0;
-    /* Remove inner spacing. */
-
     font-size: 1.2em;
-    /* Increase the text size by 20%. */
-
     line-height: 1.5em;
-    /* Add vertical space between lines for readability. */
 }
 
 /* =====================================================
-   9. WILDLIFE PAGE LAYOUT
+            WILDLIFE PAGE STYLING
    ===================================================== */
 
 .pict {
     display: grid;
-    /* Turn the container into a CSS Grid layout. */
-
     grid-template-columns: repeat(12, 1fr);
-    /* Create 12 equally sized columns. */
 
     gap: 0;
-    /* Remove spaces between grid items. */
-
     margin: 0;
-    /* Remove outer margins. */
-
     padding: 0;
-    /* Remove inner spacing. */
 }
 
 .main {
     width: 100%;
-    /* Fill the available width of the grid cell. */
-
     height: 100%;
-    /* Allow the image height to adjust automatically. */
-    /* Request a square image area. */
-
     object-fit: cover;
-    /* Fill the area without stretching the image.
-       The image may be cropped to fit. */
 }
 
 .im {
@@ -454,9 +342,7 @@ footer a {
     display: block;
 }
 
-/* =====================================================
-   2. IMAGE HOVER EFFECTS
-   ===================================================== */
+/* Hover effects & general image styling for the wildlife image grid */
 
 .pict figure {
     position: relative;
@@ -497,11 +383,7 @@ footer a {
     transition: all 0.3s ease-in-out;
 }
 
-
-/* =====================================================
-   10. FIRST AND SECOND ROWS
-   ===================================================== */
-
+/* All the animal photos good lord */
 .im1 {
     grid-column: 5 / 7;
     grid-row: 1 / 3;
@@ -599,7 +481,7 @@ footer a {
 }
 
 /* =====================================================
-   8. TOURISM PAGE LAYOUT
+            TOURISM PAGE LAYOUT
    ===================================================== */
 
 .tourism_h2 {
@@ -642,6 +524,7 @@ footer a {
     margin-top: 0;
 }
 
+/* Proceed to Booking */
 .bbutton {
     grid-column: 9 / 12;
     grid-row: 5 /8;
@@ -663,9 +546,10 @@ footer a {
 }
 
 /* =====================================================
-   8. BOOKING PAGE LAYOUT
+            BOOKING PAGE LAYOUT
    ===================================================== */
 
+/* Booking sheets styling  */
 .booking_im {
     width: 100%;
     height: 200%;
@@ -730,7 +614,7 @@ footer a {
 }
 
 /* =====================================================
-   8. REVIEWS PAGE STYLING
+            REVIEWS PAGE STYLING
    ===================================================== */
 
 .review_h2 {
@@ -805,9 +689,10 @@ footer a {
 }
 
 /* =====================================================
-   PHOTO PAGE STYLING
+            PHOTO PAGE STYLING
    ===================================================== */
 
+/* All the photos */
 .photo1 {
     grid-column: 1 / 3;
     grid-row: 1 / 3;
@@ -887,7 +772,7 @@ footer a {
 }
 
 /* =====================================================
-   16. WELCOME PAGE
+            WELCOME PAGE LAYOUT
    ===================================================== */
 
 /* Positions the photo behind the entire page */
@@ -909,7 +794,7 @@ footer a {
 }
 
 /* =====================================================
-   FOOTER CREDIT STYLING
+            FOOTER CREDIT STYLING
    ===================================================== */
 
 .credits {
@@ -919,7 +804,7 @@ footer a {
 }
 
 /* =====================================================
-   MEDIA QUERY STYLING
+            MEDIA QUERY STYLING
    ===================================================== */
 
 /* Changes the styling on screens 1024px and smaller */
@@ -974,11 +859,8 @@ footer a {
         font-size: 2em;
     }
 
-
-
-
     /* =================================================
-       18. MOBILE CONTENT WRAPPER
+                WRAPPER/ FOOTER
        ================================================= */
 
     #wrapper {
@@ -995,7 +877,7 @@ footer a {
     }
 
     /* =====================================================
-       8. INTRO PAGE LAYOUT
+                HOMEPAGE STYLING
     ==================================================== */
 
     .banner-container {
@@ -1056,7 +938,7 @@ footer a {
 
 
     /* =====================================================
-       8. NAV IMAGE BANNER
+                NAV IMAGE BANNER
     ===================================================== */
 
     .nav-banner-container {
@@ -1078,7 +960,7 @@ footer a {
     }
 
     /* =====================================================
-       8. HISTORY PAGE LAYOUT
+                HISTORY PAGE LAYOUT
        ===================================================== */
 
     .history_h2 {
@@ -1114,7 +996,7 @@ footer a {
     }
 
     /* =====================================================
-       8. POLITICS PAGE LAYOUT
+                POLITICS PAGE LAYOUT
        ===================================================== */
 
     .pict .politics_a,
@@ -1139,7 +1021,7 @@ footer a {
     }
 
     /* =====================================================
-       9. WILDLIFE PAGE LAYOUT
+                    WILDLIFE PAGE LAYOUT
        ===================================================== */
 
     .pict {
@@ -1167,7 +1049,7 @@ footer a {
     }
 
     /* =====================================================
-   8. TOURISM PAGE LAYOUT
+                TOURISM PAGE LAYOUT
    ===================================================== */
 
     .tourism_h2 {
@@ -1191,7 +1073,7 @@ footer a {
     }
 
     /* =====================================================
-       8. BOOKING PAGE LAYOUT
+            BOOKING PAGE LAYOUT
        ===================================================== */
 
     .booking_im {
@@ -1213,7 +1095,7 @@ footer a {
     }
 
     /* =====================================================
-  REVIEWS PAGE STYLING
+                REVIEWS PAGE STYLING
    ===================================================== */
 
     .review_h2 {
@@ -1238,7 +1120,7 @@ footer a {
     }
 
     /* =====================================================
-       8. IMAGE STUFF
+                IMAGE STUFF
        ===================================================== */
 
     .pict {
@@ -1300,6 +1182,7 @@ footer a {
         white-space: normal;
     }
 
+    /* Even more image styling based on media size */
     @media (max-width: 600px) {
         .pict {
             grid-template-columns: repeat(2, minmax(0, 1fr));
